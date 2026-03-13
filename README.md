@@ -1,0 +1,1 @@
+# -GRADED-ACTIVITY-Elaboration-of-an-Application-Integrated-with-a-Database
