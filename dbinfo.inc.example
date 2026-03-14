@@ -1,0 +1,6 @@
+<?php
+define('DB_SERVER', 'NOME_DA_INSTANCIA');
+define('DB_USERNAME', 'SEU_USERNAME');
+define('DB_PASSWORD', 'SUA_SENHA');
+define('DB_DATABASE', 'NOME_DATABASE');
+?>
